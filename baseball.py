@@ -11,16 +11,16 @@ if coin==500: #코인이 500이면 게임시작
                          one=int(input(str(i)+"회 스윙 위치(1~9)를 입력하세요 : "))
                  if one==ball: #투구위치와 스윙위치가 같을때
                          home=home+1 #홈런에 +1
-                         print("투구 위치는",one,"이다. 스윙 위치는",ball,"이다.") #투구위치와 스윙위치 출력
+                         print("투구 위치는",ball,"이다. 스윙 위치는",one,"이다.") #투구위치와 스윙위치 출력
                          print("홈런") #결과
                  elif one-ball==1 or one-ball==-1:
                          base=base+1 #안타에 +1
-                         print("투구 위치는",one,"이다. 스윙 위치는",ball,"이다.")
+                         print("투구 위치는",ball,"이다. 스윙 위치는",one,"이다.")
                          print("안타")
                  else:
-                         print("투구 위치는",one,"이다. 스윙 위치는",ball,"이다.")
+                         print("투구 위치는",ball,"이다. 스윙 위치는",one,"이다.")
                          print("헛스윙")
-         print("게임 종료 안타 개수는",base,"개이다. 홈런 개수는", home,"이다") #결과 출력
+         print("게임 종료 안타 개수는",base,"개이다. 홈런 개수는", home,"개이다.") #결과 출력
 else:
          print("금액이 맞지 않아 종료합니다.") #코인이 맞지 않을 경우 종료
                  
